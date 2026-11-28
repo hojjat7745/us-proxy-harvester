@@ -10,197 +10,191 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- name: US-LosAngeles-VLESS-1 [55ms | 58.0Mbps]
-  type: vless
-  server: 179.254.94.184
-  port: 443
-  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
-  udp: true
-  tls: true
-  network: tcp
-  servername: www.bing.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
-    short-id: e6052385636f0700
-- name: US-NewYorkCity-SS-2 [56ms | 167.24Mbps]
+- name: US-Washington-SS-1 [28ms | 43.34Mbps]
   type: ss
-  server: 95.215.201.18
-  port: 19999
+  server: 15.204.246.108
+  port: 8881
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: kDWvXYZoTBcGkC4
   udp: true
-- name: US-LosAngeles-SS-3 [57ms | 93.76Mbps]
-  type: ss
-  server: 23.150.152.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US-Phoenix-SS-4 [64ms | 91.97Mbps]
-  type: ss
-  server: 173.244.56.6
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: US-SanJose-SS-5 [73ms | 72.73Mbps]
-  type: ss
-  server: 137.184.89.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US-SanJose-SS-6 [77ms | 65.34Mbps]
-  type: ss
-  server: 169.197.142.68
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US-Dallas-SS-7 [89ms | 55.64Mbps]
-  type: ss
-  server: 156.146.38.168
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: US-Atlanta-SS-8 [140ms | 33.4Mbps]
-  type: ss
-  server: 149.40.57.138
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US-Atlanta-SS-9 [151ms | 33.99Mbps]
-  type: ss
-  server: 149.40.57.133
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US-Washington-SS-10 [187ms | 25.43Mbps]
+- name: US-Washington-SS-2 [34ms | 99.94Mbps]
   type: ss
   server: 193.151.163.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US-NewYorkCity-SS-11 [189ms | 25.3Mbps]
+- name: US-Washington-SS-3 [42ms | 46.57Mbps]
+  type: ss
+  server: 15.204.246.132
+  port: 7307
+  cipher: aes-256-gcm
+  password: FoOiGlkAA9yPEGP
+  udp: true
+- name: US-NewYorkCity-SS-4 [51ms | 71.1Mbps]
   type: ss
   server: 38.91.100.39
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US-Washington-SS-12 [201ms | 20.75Mbps]
-  type: ss
-  server: 15.204.233.41
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: US-NewYorkCity-SS-13 [204ms | 29.96Mbps]
-  type: ss
-  server: 45.86.51.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US-Washington-SS-14 [208ms | 29.96Mbps]
-  type: ss
-  server: 172.111.38.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US-NewYorkCity-SS-15 [209ms | 29.99Mbps]
+- name: US-NewYorkCity-SS-5 [55ms | 335.54Mbps]
   type: ss
   server: 185.230.230.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US-Chicago-SS-16 [223ms | 31.45Mbps]
+- name: US-Washington-SS-6 [55ms | 130.96Mbps]
+  type: ss
+  server: 172.111.38.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-NewYorkCity-SS-7 [57ms | 239.43Mbps]
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-Atlanta-SS-8 [62ms | 47.03Mbps]
+  type: ss
+  server: 149.40.57.138
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-Chicago-SS-9 [84ms | 69.67Mbps]
   type: ss
   server: 38.128.66.32
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US-Chicago-SS-17 [223ms | 30.34Mbps]
+- name: US-Chicago-SS-10 [86ms | 67.77Mbps]
   type: ss
   server: 216.106.178.169
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US-Washington-SS-18 [236ms | 16.03Mbps]
+- name: US-Dallas-SS-11 [115ms | 28.58Mbps]
   type: ss
-  server: 15.204.247.244
-  port: 4444
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
+  server: 156.146.38.168
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
-- name: US-Washington-SS-19 [243ms | 15.62Mbps]
+- name: US-Phoenix-SS-12 [183ms | 26.92Mbps]
   type: ss
-  server: 15.204.247.206
-  port: 4444
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
+  server: 173.244.56.6
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
-- name: US-Atlanta-SS-20 [254ms | 27.88Mbps]
+- name: US-NewYorkCity-SS-13 [193ms | 21.18Mbps]
   type: ss
-  server: 167.88.63.99
+  server: 95.215.201.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US-Atlanta-SS-21 [255ms | 28.4Mbps]
+- name: US-LosAngeles-SS-14 [197ms | 26.08Mbps]
   type: ss
-  server: 38.121.43.225
+  server: 23.150.152.38
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US-Atlanta-SS-22 [255ms | 27.05Mbps]
-  type: ss
-  server: 38.121.43.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US-Atlanta-SS-23 [264ms | 24.05Mbps]
-  type: ss
-  server: 38.121.43.231
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US-Atlanta-SS-24 [268ms | 26.01Mbps]
-  type: ss
-  server: 38.22.17.219
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US-Atlanta-SS-25 [271ms | 26.81Mbps]
-  type: ss
-  server: 38.22.17.129
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US-Washington-SS-26 [275ms | 27.21Mbps]
+- name: US-Washington-SS-15 [207ms | 26.02Mbps]
   type: ss
   server: 193.151.160.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US-Atlanta-SS-27 [277ms | 28.96Mbps]
+- name: US-SanJose-SS-16 [212ms | 23.63Mbps]
+  type: ss
+  server: 169.197.142.68
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-Atlanta-SS-17 [218ms | 34.98Mbps]
   type: ss
   server: 172.111.36.123
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-Atlanta-SS-18 [220ms | 38.55Mbps]
+  type: ss
+  server: 38.22.17.219
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-SanJose-SS-19 [221ms | 22.87Mbps]
+  type: ss
+  server: 137.184.89.151
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-Atlanta-SS-20 [222ms | 35.95Mbps]
+  type: ss
+  server: 38.22.17.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-Atlanta-SS-21 [228ms | 37.79Mbps]
+  type: ss
+  server: 38.121.43.231
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-Atlanta-SS-22 [229ms | 24.34Mbps]
+  type: ss
+  server: 38.121.43.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-Atlanta-SS-23 [231ms | 27.24Mbps]
+  type: ss
+  server: 38.121.43.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-Atlanta-SS-24 [234ms | 25.68Mbps]
+  type: ss
+  server: 167.88.63.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-Miami-SS-25 [250ms | 42.56Mbps]
+  type: ss
+  server: 162.251.62.31
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-SanJose-SS-26 [273ms | 15.93Mbps]
+  type: ss
+  server: 23.230.52.119
+  port: 42878
+  cipher: chacha20-ietf-poly1305
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  udp: true
+- name: US-Miami-SS-27 [285ms | 44.8Mbps]
+  type: ss
+  server: 38.91.107.188
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -211,66 +205,66 @@ proxy-groups:
   proxies:
   - US-Fastest-Auto
   - US-Fallback
-  - US-LosAngeles-VLESS-1 [55ms | 58.0Mbps]
-  - US-NewYorkCity-SS-2 [56ms | 167.24Mbps]
-  - US-LosAngeles-SS-3 [57ms | 93.76Mbps]
-  - US-Phoenix-SS-4 [64ms | 91.97Mbps]
-  - US-SanJose-SS-5 [73ms | 72.73Mbps]
-  - US-SanJose-SS-6 [77ms | 65.34Mbps]
-  - US-Dallas-SS-7 [89ms | 55.64Mbps]
-  - US-Atlanta-SS-8 [140ms | 33.4Mbps]
-  - US-Atlanta-SS-9 [151ms | 33.99Mbps]
-  - US-Washington-SS-10 [187ms | 25.43Mbps]
-  - US-NewYorkCity-SS-11 [189ms | 25.3Mbps]
-  - US-Washington-SS-12 [201ms | 20.75Mbps]
-  - US-NewYorkCity-SS-13 [204ms | 29.96Mbps]
-  - US-Washington-SS-14 [208ms | 29.96Mbps]
-  - US-NewYorkCity-SS-15 [209ms | 29.99Mbps]
-  - US-Chicago-SS-16 [223ms | 31.45Mbps]
-  - US-Chicago-SS-17 [223ms | 30.34Mbps]
-  - US-Washington-SS-18 [236ms | 16.03Mbps]
-  - US-Washington-SS-19 [243ms | 15.62Mbps]
-  - US-Atlanta-SS-20 [254ms | 27.88Mbps]
-  - US-Atlanta-SS-21 [255ms | 28.4Mbps]
-  - US-Atlanta-SS-22 [255ms | 27.05Mbps]
-  - US-Atlanta-SS-23 [264ms | 24.05Mbps]
-  - US-Atlanta-SS-24 [268ms | 26.01Mbps]
-  - US-Atlanta-SS-25 [271ms | 26.81Mbps]
-  - US-Washington-SS-26 [275ms | 27.21Mbps]
-  - US-Atlanta-SS-27 [277ms | 28.96Mbps]
+  - US-Washington-SS-1 [28ms | 43.34Mbps]
+  - US-Washington-SS-2 [34ms | 99.94Mbps]
+  - US-Washington-SS-3 [42ms | 46.57Mbps]
+  - US-NewYorkCity-SS-4 [51ms | 71.1Mbps]
+  - US-NewYorkCity-SS-5 [55ms | 335.54Mbps]
+  - US-Washington-SS-6 [55ms | 130.96Mbps]
+  - US-NewYorkCity-SS-7 [57ms | 239.43Mbps]
+  - US-Atlanta-SS-8 [62ms | 47.03Mbps]
+  - US-Chicago-SS-9 [84ms | 69.67Mbps]
+  - US-Chicago-SS-10 [86ms | 67.77Mbps]
+  - US-Dallas-SS-11 [115ms | 28.58Mbps]
+  - US-Phoenix-SS-12 [183ms | 26.92Mbps]
+  - US-NewYorkCity-SS-13 [193ms | 21.18Mbps]
+  - US-LosAngeles-SS-14 [197ms | 26.08Mbps]
+  - US-Washington-SS-15 [207ms | 26.02Mbps]
+  - US-SanJose-SS-16 [212ms | 23.63Mbps]
+  - US-Atlanta-SS-17 [218ms | 34.98Mbps]
+  - US-Atlanta-SS-18 [220ms | 38.55Mbps]
+  - US-SanJose-SS-19 [221ms | 22.87Mbps]
+  - US-Atlanta-SS-20 [222ms | 35.95Mbps]
+  - US-Atlanta-SS-21 [228ms | 37.79Mbps]
+  - US-Atlanta-SS-22 [229ms | 24.34Mbps]
+  - US-Atlanta-SS-23 [231ms | 27.24Mbps]
+  - US-Atlanta-SS-24 [234ms | 25.68Mbps]
+  - US-Miami-SS-25 [250ms | 42.56Mbps]
+  - US-SanJose-SS-26 [273ms | 15.93Mbps]
+  - US-Miami-SS-27 [285ms | 44.8Mbps]
 - name: US-Fastest-Auto
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies: &id001
-  - US-LosAngeles-VLESS-1 [55ms | 58.0Mbps]
-  - US-NewYorkCity-SS-2 [56ms | 167.24Mbps]
-  - US-LosAngeles-SS-3 [57ms | 93.76Mbps]
-  - US-Phoenix-SS-4 [64ms | 91.97Mbps]
-  - US-SanJose-SS-5 [73ms | 72.73Mbps]
-  - US-SanJose-SS-6 [77ms | 65.34Mbps]
-  - US-Dallas-SS-7 [89ms | 55.64Mbps]
-  - US-Atlanta-SS-8 [140ms | 33.4Mbps]
-  - US-Atlanta-SS-9 [151ms | 33.99Mbps]
-  - US-Washington-SS-10 [187ms | 25.43Mbps]
-  - US-NewYorkCity-SS-11 [189ms | 25.3Mbps]
-  - US-Washington-SS-12 [201ms | 20.75Mbps]
-  - US-NewYorkCity-SS-13 [204ms | 29.96Mbps]
-  - US-Washington-SS-14 [208ms | 29.96Mbps]
-  - US-NewYorkCity-SS-15 [209ms | 29.99Mbps]
-  - US-Chicago-SS-16 [223ms | 31.45Mbps]
-  - US-Chicago-SS-17 [223ms | 30.34Mbps]
-  - US-Washington-SS-18 [236ms | 16.03Mbps]
-  - US-Washington-SS-19 [243ms | 15.62Mbps]
-  - US-Atlanta-SS-20 [254ms | 27.88Mbps]
-  - US-Atlanta-SS-21 [255ms | 28.4Mbps]
-  - US-Atlanta-SS-22 [255ms | 27.05Mbps]
-  - US-Atlanta-SS-23 [264ms | 24.05Mbps]
-  - US-Atlanta-SS-24 [268ms | 26.01Mbps]
-  - US-Atlanta-SS-25 [271ms | 26.81Mbps]
-  - US-Washington-SS-26 [275ms | 27.21Mbps]
-  - US-Atlanta-SS-27 [277ms | 28.96Mbps]
+  - US-Washington-SS-1 [28ms | 43.34Mbps]
+  - US-Washington-SS-2 [34ms | 99.94Mbps]
+  - US-Washington-SS-3 [42ms | 46.57Mbps]
+  - US-NewYorkCity-SS-4 [51ms | 71.1Mbps]
+  - US-NewYorkCity-SS-5 [55ms | 335.54Mbps]
+  - US-Washington-SS-6 [55ms | 130.96Mbps]
+  - US-NewYorkCity-SS-7 [57ms | 239.43Mbps]
+  - US-Atlanta-SS-8 [62ms | 47.03Mbps]
+  - US-Chicago-SS-9 [84ms | 69.67Mbps]
+  - US-Chicago-SS-10 [86ms | 67.77Mbps]
+  - US-Dallas-SS-11 [115ms | 28.58Mbps]
+  - US-Phoenix-SS-12 [183ms | 26.92Mbps]
+  - US-NewYorkCity-SS-13 [193ms | 21.18Mbps]
+  - US-LosAngeles-SS-14 [197ms | 26.08Mbps]
+  - US-Washington-SS-15 [207ms | 26.02Mbps]
+  - US-SanJose-SS-16 [212ms | 23.63Mbps]
+  - US-Atlanta-SS-17 [218ms | 34.98Mbps]
+  - US-Atlanta-SS-18 [220ms | 38.55Mbps]
+  - US-SanJose-SS-19 [221ms | 22.87Mbps]
+  - US-Atlanta-SS-20 [222ms | 35.95Mbps]
+  - US-Atlanta-SS-21 [228ms | 37.79Mbps]
+  - US-Atlanta-SS-22 [229ms | 24.34Mbps]
+  - US-Atlanta-SS-23 [231ms | 27.24Mbps]
+  - US-Atlanta-SS-24 [234ms | 25.68Mbps]
+  - US-Miami-SS-25 [250ms | 42.56Mbps]
+  - US-SanJose-SS-26 [273ms | 15.93Mbps]
+  - US-Miami-SS-27 [285ms | 44.8Mbps]
 - name: US-Fallback
   type: fallback
   url: https://www.gstatic.com/generate_204
