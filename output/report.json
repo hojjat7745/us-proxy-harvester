@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-06T04:30:51.195428+00:00",
-  "total_candidates": 28258,
+  "updated_at_utc": "2026-12-06T14:46:56.336804+00:00",
+  "total_candidates": 28197,
   "tested_candidates": 600,
-  "verified_us_count": 27,
+  "verified_us_count": 24,
   "max_ping_ms_filter": 300,
   "min_download_mbps_filter": 10,
-  "avg_ping_ms": 167.0,
-  "avg_download_mbps": 39.48
+  "avg_ping_ms": 135.0,
+  "avg_download_mbps": 36.36
 }
